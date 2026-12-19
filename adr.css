@@ -1,7 +1,5 @@
 /*! Adrenic Theme */
 
-body:not(:has(#dashboard)) {
-
 .itemExternalLinks {
   display: none !important;
 }
@@ -201,6 +199,4 @@ h3.pageTitle {
 
 #slides-container {
   top: 0;
-}
-
 }
