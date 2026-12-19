@@ -1,35 +1,9 @@
-.itemExternalLinks {
-  display: none !important;
-}
-
-/* Disable clicking on the Media Bar slide area while keeping buttons clickable */
-#slides-container .slide {
-    pointer-events: none !important;
-}
-
-#slides-container .play-button,
-#slides-container .detail-button,
-#slides-container .trailer-button,
-#slides-container .favorite-button,
-#slides-container .mute-button,
-#slides-container button,
-#slides-container a,
-#slides-container .arrow-button,
-#slides-container .dot {
-    pointer-events: auto !important;
-}
-
 /* Color variables */
 :root {
-  --color-main-100: #cba6f7;
-  --color-main-300: #8b5cf6;
-  --color-main-500: #6a1ed9;
-  --color-main-700: #5a17b8;
-
-  --color-main: var(--color-main-500);
-  --color-main-lighter: var(--color-main-100);
-  --color-hover: var(--color-main-300);
-  --color-active: var(--color-main-700);
+  --color-main: #6a1ed9;
+  --color-main-lighter: #cba6f7;
+  --color-hover: #8b5cf6;
+  --color-active: #5a17b8;
   --color-hover-text: #1e1e2e;
 
   --darkerGradientPoint: #181825;
@@ -64,8 +38,9 @@
   --extraCardButtonsVisibility: block;
 }
 
+/* Global scrollbar color */
 * {
-  scrollbar-color: var(--color-main-100) transparent !important;
+  scrollbar-color: var(--color-main-lighter) transparent !important;
 }
 
 /* Login page */
@@ -73,35 +48,12 @@
   background: var(--loginPageBgUrl, var(--darkerGradientPoint)) !important;
 }
 
-.manualLoginForm::before,
-.visualLoginForm::before {
+/* Removes "Sign in to continue" text from login screen */
+.manualLoginForm::before {
   display: none !important;
 }
 
-label[for="txtManualName"] {
-  visibility: hidden;
-  position: relative;
-}
-
-label[for="txtManualName"]::after {
-  content: "Username";
-  visibility: visible;
-  position: absolute;
-  left: 0;
-}
-
-.loginDisclaimer {
-  color: var(--color-main-lighter);
-}
-
-.loginDisclaimer a {
-  color: var(--color-main);
-}
-
-.btnForgotPassword.emby-button {
-  display: none !important;
-}
-
+/* Adds custom logo to login page */
 #loginPage .justify-content-center::before {
   content: "";
   display: block;
@@ -112,6 +64,35 @@ label[for="txtManualName"]::after {
   background-repeat: no-repeat;
   background-position: center;
   background-size: 300px;
+}
+
+/* Hides "User" text on login page */
+label[for="txtManualName"] {
+  visibility: hidden;
+  position: relative;
+}
+
+/* Replaces "User" with "Username" on login page */
+label[for="txtManualName"]::after {
+  content: "Username";
+  visibility: visible;
+  position: absolute;
+  left: 0;
+}
+
+/* Removes forgot password button from login page */
+.btnForgotPassword.emby-button {
+  display: none !important;
+}
+
+/* Changes login disclaimer text color */
+.loginDisclaimer {
+  color: var(--color-main-lighter);
+}
+
+/* Changes login disclaimer link color */
+.loginDisclaimer a {
+  color: var(--color-main);
 }
 
 /* Primary buttons */
@@ -129,43 +110,12 @@ label[for="txtManualName"]::after {
   color: var(--color-hover-text) !important;
 }
 
-.btnQuick {
-  background-color: #1e1e2e !important;
-}
-
 /* Inputs */
 .emby-select-withcolor:focus-visible,
 .emby-input:focus-visible,
 .emby-textarea:focus-visible {
   border-color: var(--color-main-lighter) !important;
   outline: 2px solid var(--color-main-lighter) !important;
-}
-
-.emby-checkbox:checked+span+.checkboxOutline {
-  outline: none !important;
-}
-
-/* Tabs */
-.sectionTabs .emby-tab-button-active {
-  color: white;
-  background-color: var(--color-active);
-}
-
-.emby-tab-button:hover {
-  background-color: var(--color-hover);
-  color: black;
-}
-
-/* Watchlist icon */
-#customTabButton_0::before {
-  content: 'bookmark_outline';
-  font-family: 'Material Icons';
-}
-
-/* Requests icon */
-#customTabButton_1::before {
-  content: 'add_circle_outline';
-  font-family: 'Material Icons';
 }
 
 /* Cards / Overlays */
@@ -175,26 +125,33 @@ label[for="txtManualName"]::after {
   background-color: var(--color-main) !important;
 }
 
-.countIndicator,
-.fullSyncIndicator,
-.mediaSourceIndicator {
+/* Episode count overlay on cards */
+.countIndicator {
   background: var(--color-main) !important;
   border: var(--defaultLighterBorder);
 }
 
-/* Typography */
-h3.pageTitle {
-  font-size: 1.3em;
-  font-weight: bold;
-  line-height: 1.6 !important;
-}
-
-/* Hide Jellyfin Enhanced buttons */
-#jellyfinEnhancedSettingsLink,
-#enhancedSettingsBtn {
+/* Hide Jellyfin Enhanced user menu button */
+#jellyfinEnhancedUserMenuLink {
   display: none !important;
 }
 
+/* Moves Media Bar down slightly to show pause/mute buttons */
 #slides-container {
   top: 0;
+}
+
+/* Disable clicking on the Media Bar slide area */
+#slides-container .slide {
+    pointer-events: none !important;
+}
+
+/* Keeps Media Bar buttons clickable */
+#slides-container button {
+    pointer-events: auto !important;
+}
+
+/* Removes IMDB / Rotten Tomatoes / misc. links from media page */
+.itemExternalLinks {
+  display: none !important;
 }
