@@ -1,6 +1,6 @@
 @import url("https://cdn.jsdelivr.net/gh/lscambo13/ElegantFin@main/Theme/ElegantFin-jellyfin-theme-build-latest-minified.css");
 
-body:not(:has(#dashboardPage)) {
+body:not(:has(#dashboard)) {
 
 .itemExternalLinks {
   display: none !important;
