@@ -1,1 +1,1 @@
-# adr-jf
+Adrenic Jellyfin theme.
