@@ -1,3 +1,7 @@
+@import url("https://cdn.jsdelivr.net/gh/lscambo13/ElegantFin@main/Theme/ElegantFin-jellyfin-theme-build-latest-minified.css");
+
+body:not(:has(#dashboardPage)) {
+
 .itemExternalLinks {
   display: none !important;
 }
@@ -19,11 +23,8 @@
     pointer-events: auto !important;
 }
 
-
 /* Color variables */
 :root {
-
-  /* Primary color scale */
   --color-main-100: #cba6f7;
   --color-main-300: #8b5cf6;
   --color-main-500: #6a1ed9;
@@ -35,13 +36,11 @@
   --color-active: var(--color-main-700);
   --color-hover-text: #1e1e2e;
 
-  /* Gradient colors */
   --darkerGradientPoint: #181825;
   --darkerGradientPointAlpha: rgba(24, 24, 37, .85);
   --lighterGradientPoint: #1e1e2e;
   --lighterGradientPointAlpha: rgba(30, 30, 46, .85);
 
-  /* Header / Drawer */
   --headerColor: rgba(30, 30, 46, .8);
   --drawerColor: rgba(30, 30, 46, .9);
 
@@ -51,16 +50,13 @@
       rgba(30, 30, 46, .6) 55%,
       transparent 90%);
 
-  /* Borders */
   --borderColor: rgb(30, 30, 46);
   --darkerBorderColor: rgb(24, 24, 37);
   --lighterBorderColor: rgba(30, 30, 46, .2);
 
-  /* Selectors */
   --selectorBackgroundColor: rgb(55, 65, 81);
   --selectorBackgroundColorAlpha: rgba(55, 65, 81, .5);
 
-  /* Buttons */
   --btnMiniPlayColor: var(--color-main);
   --btnMiniPlayBorderColor: var(--color-main);
   --btnDeleteColor: rgb(169, 29, 29);
@@ -68,10 +64,7 @@
   --btnSubmitColor: rgb(61, 54, 178);
   --btnSubmitBorderColor: rgb(117, 111, 226);
 
-  /* Override theme variables */
   --checkboxCheckedBgColor: var(--color-main) !important;
-
-  /* Enables watchlist, marked played, and favorites button */
   --extraCardButtonsVisibility: block;
 }
 
@@ -79,21 +72,16 @@
   scrollbar-color: var(--color-main-100) transparent !important;
 }
 
-
 /* Login page */
-
-/* Splashscreen transparency */
 #loginPage {
   background: var(--loginPageBgUrl, var(--darkerGradientPoint)) !important;
 }
 
-/* Remove sign-in text */
 .manualLoginForm::before,
 .visualLoginForm::before {
   display: none !important;
 }
 
-/* Replace "User" with "Username" */
 label[for="txtManualName"] {
   visibility: hidden;
   position: relative;
@@ -106,7 +94,6 @@ label[for="txtManualName"]::after {
   left: 0;
 }
 
-/* Disclaimer styling */
 .loginDisclaimer {
   color: var(--color-main-lighter);
 }
@@ -115,12 +102,10 @@ label[for="txtManualName"]::after {
   color: var(--color-main);
 }
 
-/* Hide Forgot Password */
 .btnForgotPassword.emby-button {
   display: none !important;
 }
 
-/* Login logo */
 #loginPage .justify-content-center::before {
   content: "";
   display: block;
@@ -135,14 +120,12 @@ label[for="txtManualName"]::after {
 
 /* Primary buttons */
 .button-submit,
-.button-container button
-{
+.button-container button {
   background: var(--color-main) !important;
   border: none !important;
   color: white !important;
 }
 
-/* Hover */
 .button-submit:hover,
 .button-container button:hover,
 .btnQuick:hover {
@@ -150,14 +133,11 @@ label[for="txtManualName"]::after {
   color: var(--color-hover-text) !important;
 }
 
-/* Quick connect */
 .btnQuick {
   background-color: #1e1e2e !important;
 }
 
-
 /* Inputs */
-
 .emby-select-withcolor:focus-visible,
 .emby-input:focus-visible,
 .emby-textarea:focus-visible {
@@ -165,14 +145,11 @@ label[for="txtManualName"]::after {
   outline: 2px solid var(--color-main-lighter) !important;
 }
 
-/* Remove checkbox outline */
 .emby-checkbox:checked+span+.checkboxOutline {
   outline: none !important;
 }
 
-
 /* Tabs */
-
 .sectionTabs .emby-tab-button-active {
   color: white;
   background-color: var(--color-active);
@@ -195,29 +172,19 @@ label[for="txtManualName"]::after {
   font-family: 'Material Icons';
 }
 
-
 /* Cards / Overlays */
-
-/* Overlay play button */
 .cardOverlayContainer>.cardOverlayFab-primary,
 .listItemImageButton,
 .layout-mobile .cardOverlayButton-br:not([data-action="menu"])>.cardOverlayButtonIcon {
   background-color: var(--color-main) !important;
 }
 
-/* Overlay indicators */
 .countIndicator,
 .fullSyncIndicator,
 .mediaSourceIndicator {
   background: var(--color-main) !important;
   border: var(--defaultLighterBorder);
 }
-
-
-/* Header */
-
-
-
 
 /* Typography */
 h3.pageTitle {
@@ -226,14 +193,14 @@ h3.pageTitle {
   line-height: 1.6 !important;
 }
 
-
 /* Hide Jellyfin Enhanced buttons */
 #jellyfinEnhancedSettingsLink,
 #enhancedSettingsBtn {
   display: none !important;
 }
 
-
 #slides-container {
   top: 0;
+}
+
 }
