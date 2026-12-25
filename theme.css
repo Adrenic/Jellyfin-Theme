@@ -43,58 +43,6 @@
   scrollbar-color: var(--color-main-lighter) transparent !important;
 }
 
-/* Login page */
-#loginPage {
-  background: var(--loginPageBgUrl, var(--darkerGradientPoint)) !important;
-}
-
-/* Removes "Sign in to continue" text from login screen */
-.manualLoginForm::before {
-  display: none !important;
-}
-
-/* Adds custom logo to login page */
-#loginPage .justify-content-center::before {
-  content: "";
-  display: block;
-  width: 100%;
-  height: 300px;
-  margin: 0 auto 24px auto;
-  background-image: url("banner-dark.b113d4d1c6c07fcb73f0.png");
-  background-repeat: no-repeat;
-  background-position: center;
-  background-size: 300px;
-}
-
-/* Hides "User" text on login page */
-label[for="txtManualName"] {
-  visibility: hidden;
-  position: relative;
-}
-
-/* Replaces "User" with "Username" on login page */
-label[for="txtManualName"]::after {
-  content: "Username";
-  visibility: visible;
-  position: absolute;
-  left: 0;
-}
-
-/* Removes forgot password button from login page */
-.btnForgotPassword.emby-button {
-  display: none !important;
-}
-
-/* Changes login disclaimer text color */
-.loginDisclaimer {
-  color: var(--color-main-lighter);
-}
-
-/* Changes login disclaimer link color */
-.loginDisclaimer a {
-  color: var(--color-main);
-}
-
 /* Primary buttons */
 .button-submit,
 .button-container button {
@@ -103,6 +51,7 @@ label[for="txtManualName"]::after {
   color: white !important;
 }
 
+/* Button hovers */
 .button-submit:hover,
 .button-container button:hover,
 .btnQuick:hover {
@@ -129,29 +78,4 @@ label[for="txtManualName"]::after {
 .countIndicator {
   background: var(--color-main) !important;
   border: var(--defaultLighterBorder);
-}
-
-/* Hide Jellyfin Enhanced user menu button */
-#jellyfinEnhancedUserMenuLink {
-  display: none !important;
-}
-
-/* Moves Media Bar down slightly to show pause/mute buttons */
-#slides-container {
-  top: 0;
-}
-
-/* Disable clicking on the Media Bar slide area */
-#slides-container .slide {
-    pointer-events: none !important;
-}
-
-/* Keeps Media Bar buttons clickable */
-#slides-container button {
-    pointer-events: auto !important;
-}
-
-/* Removes IMDB / Rotten Tomatoes / misc. links from media page */
-.itemExternalLinks {
-  display: none !important;
 }
